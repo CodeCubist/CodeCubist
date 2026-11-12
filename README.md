@@ -39,9 +39,4 @@
       </td>
     </tr>
   </table>
-
-  <div>
-    <img src="image.png" alt="image" />
-  </div>
-
 </div>
